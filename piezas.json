@@ -13,9 +13,10 @@
    }
   },
   "ia": {
-   "version": "0.6.3",
+   "version": "0.8.1",
    "archivos": {
-    "bin/ia.py": "36d6df8fb3097e149e15174406e7d8fd82a4a4c9cac4b2ba8b2505ecb4dcdfef"
+    "bin/ia.py": "519ff39d336e358abc696cd500435f4c00a9aac27186d362c98dcfaf597375ee",
+    "escritorio/src/pieza/ia.rs": "369ffaa6ec3df71752ce4d478224486200d181a679a8bed9e2231c7162bbcd43"
    },
    "ficha": {
     "requiere": [
@@ -23,44 +24,15 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "acciones": {
-    "probarIA": {
-     "script": "ia.py",
-     "args": [
-      "probar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "ia": {
-       "tipo": "enum",
-       "valores": [
-        "claude",
-        "codex",
-        "gemini"
-       ]
-      }
-     },
-     "responde": "iaProbada",
-     "limite": 150
-    },
-    "listaIA": {
-     "script": "ia.py",
-     "args": [
-      "lista"
-     ],
-     "entrada": null,
-     "datos": {},
-     "responde": "iaLista",
-     "limite": 30
-    }
    }
   },
   "trabajos": {
-   "version": "0.2.2",
+   "version": "0.3.0",
    "archivos": {
     "bin/trabajos.py": "fe1640aec0f3f364968501f169d4b9b58f6a746e72f81f338b027f5c392bcde3",
-    "escritorio/src/pieza/progreso.rs": "7ffc66f2f47bef96415542dc025817fc52b53c65c3228c82c10f7c260f032645"
+    "app/Sources/PiezaTrabajos/LectorProgreso.swift": "7361eb8f02ba7fe42c5526e7e44bcea24d4f1f45bedf1090d6e16dbab6890b07",
+    "escritorio/src/pieza/progreso.rs": "7ffc66f2f47bef96415542dc025817fc52b53c65c3228c82c10f7c260f032645",
+    "escritorio/src/pieza/trabajos.rs": "f3e3d617e4b3ea4b5ce4f7eee18c12a6e7861829e9cd617553607e0df57ff481"
    },
    "ficha": {
     "requiere": [
@@ -82,9 +54,10 @@
    }
   },
   "red": {
-   "version": "0.2.0",
+   "version": "0.3.0",
    "archivos": {
-    "bin/red.py": "2f593085c352e52383fa4982e367827e2a794495cf29076d25085ec8349c6a6f"
+    "bin/red.py": "2f593085c352e52383fa4982e367827e2a794495cf29076d25085ec8349c6a6f",
+    "escritorio/src/pieza/red.rs": "b228aba7d3dff1cf2795ee87f07bc3a57ce0c1839ed04538e60ce839a740d4e6"
    },
    "ficha": {
     "requiere": [
@@ -158,9 +131,9 @@
    }
   },
   "contrato": {
-   "version": "0.1.3",
+   "version": "0.1.4",
    "archivos": {
-    "pruebas/contrato.py": "8b73f2e8b42df6a8c42910d1aa2e07588d4e3673672896b72fc19df889ea96e3"
+    "pruebas/contrato.py": "1a7777f2ee33c07fdbce5a9391e2854dc054d5046599d1bf3ab08d538471e5ee"
    },
    "ficha": {
     "requiere": [],
@@ -169,9 +142,10 @@
    }
   },
   "actualizaciones": {
-   "version": "0.4.0",
+   "version": "0.5.2",
    "archivos": {
-    "escritorio/src/pieza/actualizaciones.rs": "f75ebd8ebdfd8fda468cf8c613ea3509784e3cb3a5fe66c8be60ab32cf5f866f"
+    "app/Sources/PiezaActualizaciones/Actualizaciones.swift": "ab8c92a4ce314a388cbc0975f7b25d4fb4a8ad6fdbca6da60e3bcb0a4426e144",
+    "escritorio/src/pieza/actualizaciones.rs": "e241b86c0f678c0f7cd1fd21dcf290a45f46506ac75c000e5f8b6c75b6d8116c"
    },
    "ficha": {
     "requiere": [],
@@ -185,7 +159,7 @@
    }
   },
   "empaquetado": {
-   "version": "0.2.0",
+   "version": "0.2.2",
    "archivos": {
     "herramientas/python.lock": "a038e911e34657048ee048b563506591fc62fdeaa08fb071926b54da57b75d42"
    },
@@ -195,13 +169,6 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "generados": {
-    ".github/workflows/publicar.yml": "f84534ba18a0d4530db99f78215633fb890f2bdca883353f54943d8f0929ad70",
-    "build.sh": "2cabaacee88ec4fff7964c6b5ba34467cada4c4ed040ae74ba12652d74210569",
-    "escritorio/herramientas/preparar.sh": "1e7ba4f368613c69248090eecafc9fa93387d67e6261d312e9c20e9476cbbf64",
-    "herramientas/empaquetar.sh": "e40fb345270d01e9dc29b98e81e85c09ea77badbe00b573326d39b29968a220f",
-    "instalar.sh": "d7ce2eb79e6b17f6434eee1bbb11b3cad2be5a37bbccaf57cdcaf3ba712d8813"
    }
   },
   "host-ios": {
@@ -228,11 +195,11 @@
    ]
   },
   "pagina": {
-   "version": "0.1.2",
+   "version": "0.1.4",
    "archivos": {
     "docs/pagina.js": "c9e58a2e25475ad54735db260f4399809f8f20751abe6c2a6eff44466de68a43",
     "docs/pagina.css": "61bfe8b32e7d864f37540c48e38be7f25035390a0f54ba7a7773d2b640f8ee6c",
-    "docs/tema.css": "1d43c1cf027fafcbd282bd90bc87ae3937059f247fb823cd1aab2a26f7c9363e",
+    "docs/tema.css": "0f92833b29256c23f533da70292b53c493eae2da2690b5324f71429ab0ce1c74",
     "docs/sello.svg": "570728f16d129abfbc097419174d53491d7a5e58507dc3e679a592e23464dcf9",
     "docs/sello-en.svg": "5fb96b00af24dd3782c6a316d31be7c1c8b0cc5feafc1308464a31c9ad3c4822",
     "docs/pagina-comunes.json": "300c22e72e26795ad3874d1ed8ada820ad2a902de9975663abc9cbdbac4110ad",
@@ -242,22 +209,10 @@
     "requiere": [],
     "permisos": {},
     "red": []
-   },
-   "generados": {
-    ".github/workflows/pagina.yml": "e4278ce966e6b89fa55f4809b8f2dda0159b5a4b702404a5ee6c7c7e49f8ab70",
-    "docs/colores.css": "ee9f523cc402aca0986951b45f566f6412af9325f163453e15030b72fdd20d3b",
-    "docs/index.html": "1604ae5d30bda056d2b94e5d4d9e13802e7b55f052338c3b023abd3225fbf3e3",
-    "docs/sitemap.xml": "bd82e6ee0f3c435f478aa8e11e8671610a4cc2a9e5b6d7663fb24abe2cacbc99",
-    "herramientas/org.github.io/index.html": "0eb4cb2c5b061fdf912b1ce879cd5d3ff02eaa8f2b0acdac3658ea5f4a25c5ac",
-    "herramientas/org.github.io/robots.txt": "c05f61f58d258c98ac2856c00c6bf805120b870fd0b9751747371f59b8b057ab"
-   },
-   "una_vez": [
-    "docs/favicon.svg",
-    "docs/pagina.json"
-   ]
+   }
   },
   "esqueleto": {
-   "version": "0.2.0",
+   "version": "0.2.1",
    "archivos": {},
    "ficha": {
     "requiere": [
@@ -271,54 +226,16 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "una_vez": [
-    "README.md",
-    "app/Sources/Despeja/DespejaApp.swift",
-    "bin/ejemplo.py",
-    "pruebas/contrato_app.py",
-    "pruebas/correr.sh",
-    "pruebas/interfaz.mjs",
-    "pruebas/test_app.py",
-    "ui/app.css",
-    "ui/app.js",
-    "ui/demo.json",
-    "ui/index.html"
-   ]
+   }
   },
   "github": {
-   "version": "0.2.0",
+   "version": "0.3.2",
    "archivos": {},
    "ficha": {
     "requiere": [],
     "permisos": {},
     "red": []
-   },
-   "generados": {
-    ".claude/settings.json": "3f631db8a31c18e215313f6af051769001c740a97112167593a66b7222e4b936",
-    ".github/ISSUE_TEMPLATE/config.yml": "8b83d182bee32f95352af654b05412fa2272d860a96dc5682bda23601ab0c3f5",
-    ".github/ISSUE_TEMPLATE/error.yml": "49ce637f279b4de7771634b8729c4f89e4f90fc1517d779211b76beb1f7383e8",
-    ".github/ISSUE_TEMPLATE/idea.yml": "3a42f59aa8460473f3e0b2df38c62a0375784dce512816f85d5b68475e86a390",
-    ".github/dependabot.yml": "879e95122c0ffb9355822dd0079ba13a3e62c971200f2fba2476639336bf3429",
-    ".github/workflows/pieza-al-dia.yml": "107931ebcd4c9094e85e2f8c2a3c2febc23ba24f1a246193a53ae8b41e09a5a4",
-    ".github/workflows/revisar.yml": "59dcab75b13ca6e7fdf3fd28e59d0749388a5ca0b07a3d340d2274e9b0e31a15",
-    "herramientas/revisar_privacidad.sh": "73aa3a2b66a61b1f9c8d06af8840a9f24725ed4f2156245283b0b94dfae6cfd4"
-   },
-   "una_vez": [
-    ".claude/agents/despeja-privacidad.md",
-    ".claude/agents/despeja-revisor.md",
-    ".github/ISSUE_TEMPLATE/probar.yml",
-    ".github/pull_request_template.md",
-    ".gitignore",
-    "AGENTS.md",
-    "CHANGELOG.md",
-    "CLAUDE.md",
-    "CODE_OF_CONDUCT.md",
-    "CONTRIBUTING.md",
-    "GEMINI.md",
-    "LICENSE",
-    "SECURITY.md"
-   ]
+   }
   },
   "host-tauri": {
    "version": "0.1.0",
